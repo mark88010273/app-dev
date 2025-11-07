@@ -26,5 +26,5 @@ Favorite Characters
 
 ---
 
-### 📺 Why I Like It
+Why I Like It
 I love *Stranger Things* because of its mix of adventure, friendship, and nostalgia for 80s movies. The story keeps me excited every season!
